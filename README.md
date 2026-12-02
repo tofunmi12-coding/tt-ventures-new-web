@@ -1,8 +1,8 @@
-# TT Ventures — Next.js migration
+# TT Ventures Next.js migration
 
-The storefront keeps the existing TT Ventures HTML, CSS, and browser scripts as its presentation source. The App Router renders the homepage and the existing shop, account, admin, contact, delivery, returns, and payment callback pages at clean Next.js routes.
+The storefront keeps the existing TT Ventures HTML, CSS, and browser scripts as its presentation source. The App Router renders the homepage and existing shop, admin, contact, delivery, returns, and payment callback pages at clean Next.js routes. Customer login, registration, account, wishlist, and customer order history are removed. Visitors can browse and use guest checkout; admin order management remains protected.
 
-Customer and order endpoints are implemented as Next.js route handlers under `app/api/[...path]`. Data lives in in-memory arrays and resets when the server restarts. Paystack checkout still requires `PAYSTACK_SECRET_KEY`; the admin order endpoints require `ADMIN_USERNAME` and `ADMIN_PASSWORD`.
+Order data lives in in-memory arrays and resets when the server restarts. Paystack checkout requires `PAYSTACK_SECRET_KEY`; the admin order endpoints require `ADMIN_USERNAME` and `ADMIN_PASSWORD`.
 
 ## Run locally
 
@@ -14,5 +14,3 @@ npm.cmd run dev
 Open http://localhost:3001.
 
 The original project remains unchanged in the sibling `TT-ventures-main` folder.
-
-# tt-ventures-new-web

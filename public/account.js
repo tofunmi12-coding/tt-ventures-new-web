@@ -1,4 +1,4 @@
-﻿
+
 /*
  * TT Ventures - Customer Accounts
  * Requires these backend routes:
@@ -286,14 +286,14 @@ logoutButton.addEventListener("click", async () => {
     }
 });
 
-// Orange Sign In button click â†’ show sign-in form.
+// Orange Sign In button click -> show sign-in form.
 if (signinButton) {
     signinButton.addEventListener("click", () => {
         showLogin();
     });
 }
 
-// Account navigation item clicks â†’ switch sections.
+// Account navigation item clicks -> switch sections.
 accountNavItems.forEach(item => {
     item.addEventListener("click", (event) => {
         event.preventDefault();
@@ -465,7 +465,7 @@ async function loadCustomerOrderHistory() {
             (Array.isArray(order.items) ? order.items : []).forEach(item => {
                 const row = document.createElement("li");
                 row.textContent =
-                    `${item.name} Ã— ${item.quantity} â€” ${money.format(item.subtotal)}`;
+                    `${item.name} \u00d7 ${item.quantity} — ${money.format(item.subtotal)}`;
                 items.appendChild(row);
             });
 

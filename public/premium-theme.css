@@ -1381,3 +1381,266 @@ main {
 }
 
 /* End TTVENTURES marketplace refinement. */
+
+/* Right-side marketplace cart drawer and its matching backdrop. */
+.cart-drawer {
+    position: fixed;
+    inset: 0 0 0 auto;
+    z-index: 1001;
+    display: flex;
+    flex-direction: column;
+    width: min(540px, 100vw);
+    height: 100dvh;
+    padding: 0;
+    overflow: hidden;
+    background: #f1f1f2;
+    color: #282828;
+    border-left: 1px solid #dedede;
+    box-shadow: -8px 0 28px rgba(0, 0, 0, .18);
+    transform: translateX(105%);
+    visibility: hidden;
+    transition: transform 280ms ease, visibility 280ms ease;
+}
+
+.cart-drawer.open {
+    transform: translateX(0);
+    visibility: visible;
+}
+
+.cart-head {
+    flex: 0 0 auto;
+    padding: 20px 22px;
+    background: #fff;
+    border-bottom: 1px solid #e3e3e3;
+}
+
+.cart-head .eyebrow {
+    color: #777;
+}
+
+.cart-head h2,
+.cart-head h2 small {
+    color: #282828;
+}
+
+.cart-head h2 small {
+    font-size: .8em;
+    font-weight: 500;
+}
+
+.close-cart {
+    color: #333;
+}
+
+.cart-items {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+}
+
+.cart-foot {
+    flex: 0 0 auto;
+    padding-bottom: calc(22px + env(safe-area-inset-bottom));
+    background: #fff;
+}
+
+#checkout-button {
+    min-height: 48px;
+    border-color: #f68b1e;
+    background: #f68b1e;
+    color: #fff;
+}
+
+#checkout-button:hover {
+    border-color: #e67e12;
+    background: #e67e12;
+    color: #fff;
+}
+
+.backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(0, 0, 0, .48);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 220ms ease, visibility 220ms ease;
+}
+
+.backdrop.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+body.cart-open,
+body.cart-is-open {
+    overflow: hidden;
+}
+
+@media (max-width: 600px) {
+    .cart-drawer {
+        width: 100vw;
+        border-left: 0;
+    }
+
+    .footer-main,
+    .footer-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 22px;
+    }
+
+    .footer-main .footer-column,
+    .footer-grid > div:nth-child(2),
+    .footer-grid > div:nth-child(3) {
+        display: flex;
+        min-width: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .footer-main .footer-column h3,
+    .footer-grid > div:nth-child(2) h4,
+    .footer-grid > div:nth-child(3) h4 {
+        margin: 0 0 4px;
+    }
+
+    .footer-main .footer-column a,
+    .footer-grid > div:nth-child(2) a,
+    .footer-grid > div:nth-child(3) a {
+        display: block;
+        width: fit-content;
+        min-height: 38px;
+        padding: 7px 0;
+    }
+}
+
+/* Payment choice styled after the supplied Paystack checkout reference. */
+#checkout-form .payment-methods {
+    gap: 14px;
+    margin: 24px 0 16px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
+
+#checkout-form .payment-methods legend {
+    padding: 0;
+    color: #647184;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+#checkout-form .payment-card {
+    min-height: 116px;
+    gap: 14px;
+    padding: 18px;
+    border-color: #dfe4ec;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 2px 6px rgba(31, 45, 64, .08);
+}
+
+#checkout-form .payment-card:has(input:checked) {
+    border-color: #c9a45c;
+    background: #fffdf8;
+    box-shadow: 0 2px 8px rgba(31, 45, 64, .1), inset 0 0 0 1px #c9a45c;
+}
+
+#checkout-form .payment-icon {
+    width: 48px;
+    height: 48px;
+    flex: 0 0 48px;
+    border-radius: 13px;
+    background: #f4f6fa;
+    color: #8999b0;
+}
+
+#checkout-form .payment-icon svg {
+    width: 25px;
+    height: 25px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.8;
+}
+
+#checkout-form .payment-copy strong {
+    color: #202a39;
+    font-size: 16px;
+}
+
+#checkout-form .payment-copy small {
+    color: #657387;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .04em;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+#checkout-form .payment-check {
+    width: 22px;
+    height: 22px;
+    border: 2px solid #d8dee8;
+}
+
+#checkout-form .payment-card:has(input:checked) .payment-check {
+    border: 6px solid #c9a45c;
+}
+
+.billing-account {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 8px 14px;
+    margin: 8px 0 20px;
+    padding: 16px 18px;
+    border: 1px solid #dfe4ec;
+    border-radius: 14px;
+    background: #f8f9fb;
+    box-shadow: 0 2px 6px rgba(31, 45, 64, .07);
+}
+
+.billing-account-label {
+    color: #647184;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+#checkout-billing-email {
+    grid-column: 1 / -1;
+    min-width: 0;
+    color: #202a39;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.billing-account small {
+    grid-column: 1 / -1;
+    color: #778396;
+    font-size: 12px;
+}
+
+@media (max-width: 480px) {
+    #checkout-form .payment-card {
+        min-height: 104px;
+        gap: 10px;
+        padding: 14px;
+    }
+
+    #checkout-form .payment-copy strong {
+        font-size: 14px;
+    }
+
+    #checkout-form .payment-copy small {
+        font-size: 10px;
+    }
+}

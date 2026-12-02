@@ -1,6 +1,6 @@
-﻿
+
 /* ========================================
-   TT VENTURES â€” STORE FUNCTIONALITY
+   TT VENTURES — STORE FUNCTIONALITY
    Demo products, browser cart and checkout
 ======================================== */
 
@@ -10,7 +10,7 @@ const PRODUCTS = [
         name: "Essential Black Tee",
         category: "Men's Clothing",
         price: 12000,
-        rating: "â˜…â˜…â˜…â˜…â˜…",
+        rating: "\u2605\u2605\u2605\u2605\u2605",
         tag: "BESTSELLER",
         image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=80"
     },
@@ -19,7 +19,7 @@ const PRODUCTS = [
         name: "Relaxed Fit Shirt",
         category: "Men's Clothing",
         price: 15000,
-        rating: "â˜…â˜…â˜…â˜…â˜…",
+        rating: "\u2605\u2605\u2605\u2605\u2605",
         tag: "EVERYDAY",
         image: "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=700&q=80"
     },
@@ -28,7 +28,7 @@ const PRODUCTS = [
         name: "Streetwear Hoodie",
         category: "Men's Clothing",
         price: 28000,
-        rating: "â˜…â˜…â˜…â˜…â˜…",
+        rating: "\u2605\u2605\u2605\u2605\u2605",
         tag: "POPULAR",
         image: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=700&q=80"
     },
@@ -37,7 +37,7 @@ const PRODUCTS = [
         name: "Urban Jacket",
         category: "Men's Clothing",
         price: 38000,
-        rating: "â˜…â˜…â˜…â˜…â˜†",
+        rating: "\u2605\u2605\u2605\u2605\u2606",
         tag: "NEW",
         image: "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=700&q=80"
     },
@@ -46,7 +46,7 @@ const PRODUCTS = [
         name: "Classic Sneakers",
         category: "Shoes & Sneakers",
         price: 45000,
-        rating: "â˜…â˜…â˜…â˜…â˜…",
+        rating: "\u2605\u2605\u2605\u2605\u2605",
         tag: "BESTSELLER",
         image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=80"
     },
@@ -55,7 +55,7 @@ const PRODUCTS = [
         name: "Daily Sneakers",
         category: "Shoes & Sneakers",
         price: 52000,
-        rating: "â˜…â˜…â˜…â˜…â˜…",
+        rating: "\u2605\u2605\u2605\u2605\u2605",
         tag: "JUST IN",
         image: "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=700&q=80"
     },
@@ -64,7 +64,7 @@ const PRODUCTS = [
         name: "Everyday Cap",
         category: "Bags & Accessories",
         price: 9000,
-        rating: "â˜…â˜…â˜…â˜…â˜†",
+        rating: "\u2605\u2605\u2605\u2605\u2606",
         tag: "",
         image: "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=700&q=80"
     },
@@ -73,7 +73,7 @@ const PRODUCTS = [
         name: "Crossbody Bag",
         category: "Bags & Accessories",
         price: 18000,
-        rating: "â˜…â˜…â˜…â˜…â˜…",
+        rating: "\u2605\u2605\u2605\u2605\u2605",
         tag: "EVERYDAY",
         image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=700&q=80"
     },
@@ -82,7 +82,7 @@ const PRODUCTS = [
         name: "Designer Comfort Sleeper",
         category: "Designer Sleepers",
         price: 14000,
-        rating: "â˜…â˜…â˜…â˜…â˜…",
+        rating: "\u2605\u2605\u2605\u2605\u2605",
         tag: "COMFORT",
         image: "https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=700&q=80"
     },
@@ -91,7 +91,7 @@ const PRODUCTS = [
         name: "Premium Slide Sleeper",
         category: "Designer Sleepers",
         price: 18000,
-        rating: "â˜…â˜…â˜…â˜…â˜†",
+        rating: "\u2605\u2605\u2605\u2605\u2606",
         tag: "POPULAR",
         image: "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=700&q=80"
     }
@@ -417,7 +417,7 @@ function renderCart() {
 
             const minus = document.createElement("button");
             minus.type = "button";
-            minus.textContent = "âˆ’";
+            minus.textContent = "\u2212";
             minus.setAttribute(
                 "aria-label",
                 `Remove one ${product.name}`
@@ -604,7 +604,7 @@ if (menuToggle && mainNav) {
             "aria-label",
             isOpen ? "Close navigation" : "Open navigation"
         );
-        menuToggle.textContent = isOpen ? "Ã—" : "â˜°";
+        menuToggle.textContent = isOpen ? "\u00d7" : "\u2630";
     });
 
     mainNav.querySelectorAll("a").forEach(link => {
@@ -612,7 +612,7 @@ if (menuToggle && mainNav) {
             mainNav.classList.remove("open");
             menuToggle.setAttribute("aria-expanded", "false");
             menuToggle.setAttribute("aria-label", "Open navigation");
-            menuToggle.textContent = "â˜°";
+            menuToggle.textContent = "\u2630";
         });
     });
 }
@@ -627,30 +627,6 @@ if (requestedCategory) {
     renderProducts();
 }
 
-/* Newsletter demo â€” not connected to a mailing service. */
-const newsletterForm = document.getElementById("newsletter-form");
-
-if (newsletterForm) {
-    newsletterForm.addEventListener("submit", event => {
-        event.preventDefault();
-
-        const emailInput =
-            document.getElementById("newsletter-email");
-        const message =
-            document.getElementById("newsletter-message");
-
-        if (
-            emailInput &&
-            emailInput.checkValidity() &&
-            message
-        ) {
-            message.textContent =
-                "Thanks! Newsletter signup needs to be connected.";
-            newsletterForm.reset();
-        }
-    });
-}
-
 /* ========================================
    CHECKOUT FORM
 ======================================== */
@@ -660,9 +636,19 @@ const checkoutOverlay = document.getElementById("checkout-overlay");
 const checkoutClose = document.getElementById("checkout-close");
 const checkoutForm = document.getElementById("checkout-form");
 const checkoutTotal = document.getElementById("checkout-total");
+const checkoutEmailInput = document.getElementById("checkout-email");
+const checkoutBillingEmail = document.getElementById("checkout-billing-email");
 const placeOrderButton =
     document.getElementById("place-order-button");
 
+function updateBillingEmail() {
+    if (!checkoutEmailInput || !checkoutBillingEmail) return;
+    checkoutBillingEmail.textContent = checkoutEmailInput.value.trim() || "Enter your email above";
+}
+
+if (checkoutEmailInput) {
+    checkoutEmailInput.addEventListener("input", updateBillingEmail);
+}
 /* Display the current order total. */
 function updateCheckoutTotal() {
     if (checkoutTotal) {
@@ -690,6 +676,7 @@ function openCheckout() {
     checkoutOverlay.setAttribute("aria-hidden", "false");
     document.body.style.overflow = "hidden";
 
+    updateBillingEmail();
     document.getElementById("checkout-name")?.focus();
 }
 
@@ -831,7 +818,7 @@ if (checkoutForm) {
         } finally {
             if (placeOrderButton) {
                 placeOrderButton.disabled = false;
-                placeOrderButton.textContent = "Place Order";
+                placeOrderButton.textContent = "Continue to Paystack";
             }
         }
     });

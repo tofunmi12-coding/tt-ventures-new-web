@@ -9,7 +9,6 @@ const pages = {
   delivery: { file: "delivery.html", title: "Delivery Information | TT Ventures" },
   returns: { file: "returns.html", title: "Returns & Exchanges | TT Ventures" },
   admin: { file: "admin.html", title: "Order Admin | TT Ventures" },
-  account: { file: "account.html", title: "My Account | TT Ventures" },
   "payment-callback": { file: "payment-callback.html", title: "Payment Status | TT Ventures" },
 };
 

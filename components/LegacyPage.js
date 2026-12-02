@@ -9,7 +9,6 @@ const linkRoutes = [
   ["delivery.html", "/delivery"],
   ["returns.html", "/returns"],
   ["admin.html", "/admin"],
-  ["account.html", "/account"],
   ["payment-callback.html", "/payment-callback"],
 ];
 
@@ -28,7 +27,7 @@ export default function LegacyPage({ file }) {
   }
 
   const bodyClass = bodyAttributes.match(/\bclass=["']([^"']*)["']/i)?.[1] ?? "";
-  const scripts = [...new Set(scriptSources)];
+  const scripts = [...new Set(scriptSources.filter((source) => source !== "auth-modal.js"))];
 
   return (
     <>
