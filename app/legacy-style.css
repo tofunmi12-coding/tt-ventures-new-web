@@ -1,4 +1,4 @@
-﻿/* TT VENTURES â€” Premium Gold Design System
+/* TT VENTURES — Premium Gold Design System
    Replace the existing style.css with this file.
    Designed to work with the existing HTML and JavaScript hooks. */
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
@@ -2325,7 +2325,7 @@ textarea::placeholder {
 }
 
 /* ========================================
-   TTVENTURES â€” PREMIUM FOOTER
+   TTVENTURES — PREMIUM FOOTER
 ======================================== */
 
 .site-footer {
@@ -2538,7 +2538,7 @@ textarea::placeholder {
    }
 }
 
-/* TTVENTURES â€” Premium payment selection */
+/* TTVENTURES — Premium payment selection */
 
 .checkout-overlay,
 .checkout-modal {
@@ -2643,7 +2643,7 @@ textarea::placeholder {
 }
 
 /* ==========================================
-   TTVENTURES â€” PREMIUM SHOPPING CART
+   TTVENTURES — PREMIUM SHOPPING CART
    Jumia-inspired layout with luxury styling
 ========================================== */
 
@@ -2738,7 +2738,7 @@ textarea::placeholder {
    line-height: 1.7;
 }
 
-/* Common product row patterns â€” compatible with many cart templates */
+/* Common product row patterns — compatible with many cart templates */
 .cart-items>*,
 .cart-item {
    margin-bottom: 12px;
@@ -2858,8 +2858,8 @@ textarea::placeholder {
 /* Backdrop */
 .backdrop {
    background: rgba(15, 15, 15, 0.58);
-   backdrop-filter: blur(3px);
-   -webkit-backdrop-filter: blur(3px);
+   backdrop-filter: none;
+   -webkit-backdrop-filter: none;
 }
 
 /* Responsive mobile cart */
@@ -2905,7 +2905,7 @@ textarea::placeholder {
 }
 
 /* ==========================================
-   TTVENTURES â€” CART & CHECKOUT REDESIGN
+   TTVENTURES — CART & CHECKOUT REDESIGN
 ========================================== */
 
 /* Cart footer */
@@ -2989,8 +2989,8 @@ textarea::placeholder {
 .checkout-overlay {
    padding: 20px;
    background: rgba(17, 17, 17, 0.68);
-   backdrop-filter: blur(5px);
-   -webkit-backdrop-filter: blur(5px);
+   backdrop-filter: none;
+   -webkit-backdrop-filter: none;
 }
 
 /* Checkout modal */
@@ -3211,7 +3211,7 @@ textarea::placeholder {
    }
 }
 
-/* TTVENTURES â€” Premium payment method cards */
+/* TTVENTURES — Premium payment method cards */
 
 #checkout-form .payment-methods {
    display: flex;
@@ -3342,7 +3342,7 @@ textarea::placeholder {
 }
 
 /* ========================================
-   TTVENTURES â€” Premium Checkout Refinement
+   TTVENTURES — Premium Checkout Refinement
    Add this at the bottom of style.css
 ======================================== */
 
@@ -3556,7 +3556,7 @@ textarea::placeholder {
    }
 }
 
-/* TTVENTURES â€” Smooth Shopping Cart Drawer */
+/* TTVENTURES — Smooth Shopping Cart Drawer */
 
 .cart-drawer {
    transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1),
@@ -3609,7 +3609,7 @@ body.cart-open {
    }
 }
 
-/* TTVENTURES â€” Responsive Product Grid */
+/* TTVENTURES — Responsive Product Grid */
 @media (max-width: 600px) {
 
    .products-grid,
@@ -3657,7 +3657,7 @@ body.cart-open {
 }
 
 /* ========================================
-   TTVENTURES â€” Mobile Homepage Layout
+   TTVENTURES — Mobile Homepage Layout
 ======================================== */
 
 @media (max-width: 600px) {
@@ -3951,7 +3951,7 @@ body.cart-open {
     place-items: center;
     padding: 16px;
     background: rgba(12, 12, 11, 0.78);
-    backdrop-filter: blur(5px);
+    backdrop-filter: none;
 }
 
 .tt-auth-panel {

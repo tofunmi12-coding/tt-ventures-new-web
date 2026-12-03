@@ -1644,3 +1644,54 @@ body.cart-is-open {
         font-size: 10px;
     }
 }
+
+/* Ensure the cart content stays crisp above every overlay. */
+.cart-drawer,
+#cart-drawer,
+.cart-drawer.open,
+#cart-drawer.open {
+    z-index: 1201 !important;
+    filter: none !important;
+    opacity: 1 !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+}
+
+.backdrop {
+    z-index: 1200 !important;
+    background: rgba(10, 10, 10, .52) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+}
+
+.checkout-overlay,
+#checkout-overlay {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+}
+
+@media (max-width: 600px) {
+    .site-footer, footer.footer {
+        padding: 22px 18px calc(20px + env(safe-area-inset-bottom));
+    }
+    .site-footer .footer-main, footer.footer .footer-grid { gap: 14px; }
+    .site-footer .footer-column, footer.footer .footer-grid > div {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+    }
+    .site-footer .footer-column h3, footer.footer .footer-grid h4 { margin: 0 0 4px; }
+    .site-footer .footer-column a, footer.footer .footer-grid a {
+        min-height: 32px;
+        margin: 0;
+        padding: 4px 0;
+        line-height: 1.4;
+    }
+    .site-footer .footer-bottom, footer.footer .footer-bottom {
+        display: grid;
+        gap: 4px;
+        margin-top: 12px;
+        padding-top: 10px;
+    }
+}
