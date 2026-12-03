@@ -1752,3 +1752,57 @@ body.cart-is-open {
         padding-top: 12px;
     }
 }
+
+/* Keep overlays from softening the cart or checkout content. */
+.cart-drawer,
+#cart-drawer,
+.cart-drawer.open,
+#cart-drawer.open {
+    filter: none !important;
+    opacity: 1 !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+}
+
+.backdrop,
+.checkout-overlay,
+#checkout-overlay {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+}
+
+/* Finish the mobile page with a compact, readable footer. */
+@media (max-width: 600px) {
+    .site-footer,
+    footer.footer {
+        padding-top: 22px;
+        padding-bottom: calc(20px + env(safe-area-inset-bottom));
+    }
+
+    .site-footer .footer-main,
+    footer.footer .footer-grid {
+        gap: 14px;
+    }
+
+    .site-footer .footer-brand p,
+    footer.footer .footer-grid > div:first-child p {
+        max-width: 38ch;
+        margin: 6px 0 0;
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .site-footer .footer-column a,
+    footer.footer .footer-grid a {
+        min-height: 32px;
+        padding: 4px 0;
+    }
+
+    .site-footer .footer-bottom,
+    footer.footer .footer-bottom {
+        gap: 4px;
+        margin-top: 12px;
+        padding-top: 10px;
+        line-height: 1.45;
+    }
+}
