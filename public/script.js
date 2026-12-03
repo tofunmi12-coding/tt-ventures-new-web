@@ -229,7 +229,7 @@ function renderProducts() {
         const addButton = document.createElement("button");
         addButton.className = "quick-add";
         addButton.type = "button";
-        addButton.textContent = "Add to bag +";
+        addButton.textContent = "Add to cart +";
         addButton.addEventListener(
             "click",
             () => addToCart(product.id)
@@ -341,7 +341,8 @@ function addToCart(productId) {
     saveCart();
     renderCart();
     updateCartCount();
-    showToast(`${product.name} added to your bag.`);
+    showToast(`${product.name} added to your cart.`);
+    openCart();
 }
 
 /* Change an item's quantity or remove it. */
