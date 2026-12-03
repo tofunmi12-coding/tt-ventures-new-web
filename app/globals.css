@@ -236,3 +236,91 @@
     gap: 9px 7px;
   }
 }
+
+/* Phone homepage layout based on the supplied TT Ventures references. */
+@media (max-width: 600px) {
+  .legacy-page-content .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    margin: 12px;
+    padding: 22px 18px 16px;
+    border-radius: 14px;
+  }
+
+  .legacy-page-content .hero-copy { order: 0; }
+  .legacy-page-content .hero-image { order: 1; min-width: 0; }
+  .legacy-page-content .hero-image img {
+    display: block;
+    width: 100%;
+    height: clamp(210px, 66vw, 330px);
+    border-radius: 8px;
+    object-fit: cover;
+  }
+  .legacy-page-content .hero h1 {
+    margin: 8px 0 12px;
+    font-size: clamp(34px, 10vw, 48px);
+    line-height: 1.02;
+  }
+  .legacy-page-content .hero .intro { margin: 0 0 16px; line-height: 1.6; }
+  .legacy-page-content .hero .button { width: fit-content; min-height: 44px; }
+  .legacy-page-content .hero-note { margin: 10px 0 0; }
+
+  .legacy-page-content .editorial {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    margin: 12px;
+    overflow: hidden;
+    border-radius: 14px;
+  }
+  .legacy-page-content .editorial > img {
+    width: 100%;
+    height: clamp(230px, 74vw, 360px);
+    object-fit: cover;
+  }
+  .legacy-page-content .editorial > div { padding: 22px 18px 24px; }
+  .legacy-page-content .editorial h2 { margin: 8px 0 12px; font-size: clamp(32px, 9vw, 44px); line-height: 1.04; }
+  .legacy-page-content .editorial > div > p:not(.eyebrow) { line-height: 1.55; }
+
+  .legacy-page-content .values {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    margin: 12px;
+    padding: 8px 18px;
+    border-radius: 12px;
+  }
+  .legacy-page-content .values > div {
+    display: grid;
+    grid-template-columns: 34px minmax(0, 1fr);
+    column-gap: 8px;
+    align-items: baseline;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(30, 30, 30, .12);
+  }
+  .legacy-page-content .values > div:last-child { border-bottom: 0; }
+  .legacy-page-content .values > div > b { grid-row: 1 / span 2; }
+  .legacy-page-content .values h3 { margin: 0; }
+  .legacy-page-content .values p { grid-column: 2; margin: 4px 0 0; line-height: 1.45; }
+
+  .legacy-page-content .bottom-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    margin: 12px;
+    padding: 24px 18px;
+    border-radius: 14px;
+  }
+  .legacy-page-content .bottom-cta h2 { margin: 0 0 8px; font-size: clamp(30px, 8.5vw, 42px); line-height: 1.08; }
+  .legacy-page-content .bottom-cta .button { min-height: 44px; }
+
+  .legacy-page-content .site-footer { padding: 24px 18px calc(20px + env(safe-area-inset-bottom)); }
+  .legacy-page-content .footer-main { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .legacy-page-content .footer-brand p { max-width: 38ch; margin: 7px 0 0; line-height: 1.5; }
+  .legacy-page-content .footer-column { display: flex; flex-direction: column; align-items: flex-start; gap: 0; }
+  .legacy-page-content .footer-column h3 { margin: 0 0 5px; }
+  .legacy-page-content .footer-column a { min-height: 34px; margin: 0; padding: 5px 0; }
+  .legacy-page-content .footer-bottom { display: grid; gap: 5px; margin-top: 16px; padding-top: 12px; }
+}
